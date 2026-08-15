@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Music Player</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="player-container">
+    <!-- Album Art / Header -->
+    <div class="cover-container">
+      <img id="cover" src="" alt="Album Art" />
+    </div>
+
+    <!-- Track Details -->
+    <div class="track-info">
+      <h2 id="title">Song Title</h2>
+      <h3 id="artist">Artist Name</h3>
+    </div>
+
+    <!-- Hidden Audio Element -->
+    <audio id="audio"></audio>
+
+    <!-- Progress Bar & Timers -->
+    <div class="progress-container" id="progress-container">
+      <div class="progress-bar" id="progress"></div>
+    </div>
+    <div class="time-container">
+      <span id="current-time">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+
+    <!-- Audio Controls -->
+    <div class="controls">
+      <button id="prev" class="action-btn" title="Previous">&#10094;&#10094;</button>
+      <button id="play" class="action-btn main-btn" title="Play/Pause">&#9654;</button>
+      <button id="next" class="action-btn" title="Next">&#10095;&#10095;</button>
+    </div>
+
+    <!-- Volume Bar -->
+    <div class="volume-container">
+      <span class="vol-icon">&#x1F50A;</span>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.8" />
+    </div>
+
+    <!-- Bonus: Interactive Playlist -->
+    <div class="playlist-container">
+      <h4>Playlist</h4>
+      <ul id="playlist"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
